@@ -1,0 +1,357 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  background-color: #f2f5f8;
+}
+
+a {
+  text-decoration: none;
+}
+/* header CSS */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  background-color: #1b365d;
+  padding: 20px;
+}
+
+#logo {
+  height: 50px;
+}
+
+#avator {
+  height: 30px;
+}
+
+.page-link-btn {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.page-link-btn > p {
+  color: white;
+
+  font-size: 1.2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.page-link-btn:active {
+  transform: scale(0.95);
+}
+
+.page-link-btn:hover {
+  cursor: pointer;
+}
+
+.page-link {
+  position: fixed;
+  top: 102.57px;
+  right: 8px;
+  z-index: 2000;
+  padding: 15px;
+  background-color: #1b365d;
+  border-radius: 10px;
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.page-link a {
+  color: white;
+  font-size: 1.2rem;
+}
+
+.page-link.active {
+  display: flex;
+}
+
+/*  */
+
+/* footer CSS */
+
+.footer {
+  background-color: #1b365d;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.footer p {
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.contact-us {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#gmail {
+  height: 20px;
+}
+
+/*  */
+
+.main {
+  flex: 1;
+}
+
+.container {
+  margin: 20px auto;
+  max-width: 1200px;
+}
+
+.title {
+  color: #1b365d;
+  font-size: 2rem;
+  font-weight: 800;
+  max-width: 1200px;
+}
+
+.tile-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 3.5rem;
+}
+
+.tile {
+  background-color: white;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 10px 10px 10px #d7e0ec;
+}
+
+.tile:hover {
+  transform: scale(0.98);
+  cursor: pointer;
+}
+
+.tile-data {
+  width: fit-content;
+  font-size: 1.5rem;
+  font-weight: 550;
+  color: #1b365d;
+  margin: 0;
+  padding: 0;
+}
+
+.tile-price {
+  width: fit-content;
+  font-size: 2rem;
+  font-weight: 700;
+  color: black;
+  margin: 0;
+}
+
+.car-img {
+  width: 216px;
+  align-self: center;
+}
+
+.car-img.popup-img {
+  width: 300px;
+}
+
+.btn {
+  padding: 10px;
+  border-radius: 50px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  min-width: 100px;
+}
+
+.btn.allow {
+  background-color: green;
+}
+
+.btn.primary {
+  background-color: #1b365d;
+}
+
+.btn.danger {
+  background-color: red;
+}
+
+.btn.cancel {
+  background-color: lightgray;
+}
+
+.btn.purchase,
+.btn.buy {
+  background-color: #ff4b2b;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.twin-btn {
+  align-self: center;
+  display: flex;
+  gap: 10px;
+}
+
+/*  */
+
+/* Popup CSS */
+.overlay {
+  position: fixed;
+  display: none;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3000;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(32, 32, 32, 0.5);
+}
+
+.overlay.active {
+  display: flex;
+}
+
+.tile.popup,
+.tile.static-tile {
+  box-shadow: none;
+  cursor: auto;
+}
+
+.tile.popup:hover,
+.tile.static-tile:hover {
+  transform: none;
+}
+
+.paragraph {
+  margin: 0;
+  padding: 0;
+  font-size: 18px;
+  color: #333333;
+  text-align: justify;
+  max-width: 400px;
+}
+
+.info-popup {
+  gap: 30px;
+}
+
+.info-popup > h1 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin: 0;
+}
+
+.info-popup > img {
+  align-self: center;
+  height: 200px;
+  width: 200px;
+}
+
+.info-popup > p {
+  text-align: center;
+  font-size: 1.5rem;
+  margin: 0;
+  font-weight: 700;
+}
+/*  */
+
+/* Form elements */
+
+.form-cont {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  min-width: 350px;
+  background-color: white;
+  border-radius: 10px;
+  border: 1px solid #adb0b3;
+  padding: 30px;
+}
+
+.form-title {
+  margin: 0;
+  color: #1b365d;
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+label {
+  font-size: 1.4rem;
+  color: #1b365d;
+}
+
+form input[type="text"],
+input[type="number"],
+textarea {
+  padding: 5px;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  margin-bottom: 25px;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 100px;
+  border: 2px solid #1b365d;
+}
+
+.file-input::file-selector-button {
+  padding: 10px;
+  border-radius: 5px;
+  color: white;
+  background-color: #1b365d;
+  border: none;
+  cursor: pointer;
+  font-size: 1.3rem;
+  margin-left: 10px;
+}
+
+form input[type="file"] {
+  color: #1b365d;
+  font-size: 1.3rem;
+  font-weight: 550;
+}
+
+/* postcar specific */
+
+.num-box {
+  width: 100px;
+  margin-left: 5px;
+}
+
+.year-price {
+  display: flex;
+  justify-content: space-between;
+}
+
+.img {
+  margin-bottom: 20px;
+}
+
+/*  */

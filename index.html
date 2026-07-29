@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+    <style>
+      .detail,
+      .success {
+        display: none;
+      }
+
+      .detail.active,
+      .success.active {
+        display: flex;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <a href="./index.html"><img id="logo" src="./Images/logo.png" /></a>
+      <div class="page-link-btn">
+        <img id="avator" src="./Images/Avator.png" />
+        <p>Login</p>
+      </div>
+    </div>
+
+    <div class="page-link admin">
+      <a href="./manageusers.html">● Manage users</a>
+      <a href="./managecars.html">● Manage cars</a>
+      <a href="">● Logout</a>
+    </div>
+
+    <div class="page-link user">
+      <a href="./editprofile.html">● Edit profile</a>
+      <a href="./postcar.html">● Post car</a>
+      <a href="./postedcars.html">● View car status</a>
+      <a href="">● Logout</a>
+    </div>
+
+    <!--  -->
+
+    <div class="main">
+      <div class="container">
+        <h1 class="title">Cars for Sale</h1>
+        <div class="tile-container">
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+          <div class="tile tile-home">
+            <img class="car-img" src="./Images/car.png" />
+            <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+            <h1 class="tile-price">25000 birr</h1>
+            <button class="btn purchase">Purchase</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay">
+      <!-- Detail Popup -->
+      <div class="tile popup detail">
+        <img class="car-img popup-img" src="./Images/car.png" />
+        <h2 class="tile-data">Xiaomi SU7 (2025)</h2>
+        <h2 class="tile-data">Details:</h2>
+        <p class="paragraph">
+          This is a good car, I used it for a while, it is a fantastic car, It
+          has got 500miles of range per 1 charge, it also comes with a diesel
+          generator that lets you chrage the EV by using diesel which is very
+          convenient for backup.
+        </p>
+        <h2 class="tile-data">Price: 25000 birr</h2>
+        <button class="btn buy">Buy</button>
+        <button class="btn cancel">Cancel</button>
+      </div>
+
+      <!-- Success Popup-->
+      <div class="tile popup info-popup success">
+        <img src="./Images/success.png" />
+        <h1>Order Success!</h1>
+        <p>Your order is successfully placed.</p>
+        <p>The car will be delivered soon.</p>
+        <button class="btn cancel">Cancel</button>
+      </div>
+    </div>
+
+    <!--  -->
+
+    <div class="footer">
+      <div class="contact-us">
+        <p>&copy; 2025 All rights reserved. Contact us via</p>
+        <a href="mailto:enycardealership@gmail.com"
+          ><img id="gmail" src="./Images/gmail.png"
+        /></a>
+      </div>
+    </div>
+    <script src="./index.js"></script>
+    <script>
+      tile.forEach((btn) => {
+        btn.addEventListener("click", openDetail);
+      });
+
+      buy.addEventListener("click", openSuccess);
+
+      overlay.addEventListener("click", (e) => {
+        if (overlay.classList.contains("active")) {
+          if (e.target === overlay) overlay.classList.remove("active");
+        }
+      });
+
+      cancel.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          closePopup();
+          closeOverlay();
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Users</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .table-btn {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .table-btn button {
+        border-radius: 5px;
+        padding: 5px;
+      }
+
+      th {
+        background: #1b365d;
+        color: white;
+        padding: 10px;
+        font-size: 1.2rem;
+      }
+
+      td {
+        padding: 6px;
+        border: 2px solid #1b365d;
+        font-size: 1.2rem;
+      }
+
+      /* popup */
+      .del-confirmation,
+      .ban-confirmation,
+      .unban-confirmation {
+        display: none;
+      }
+
+      .del-confirmation.active,
+      .ban-confirmation.active,
+      .unban-confirmation.active {
+        display: flex;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <a href="./index.html"><img id="logo" src="./Images/logo.png" /></a>
+      <div class="page-link-btn">
+        <img id="avator" src="./Images/Avator.png" />
+        <p>Login</p>
+      </div>
+    </div>
+
+    <div class="page-link admin">
+      <a href="./manageusers.html">● Manage users</a>
+      <a href="./managecars.html">● Manage cars</a>
+      <a href="">● Logout</a>
+    </div>
+
+    <div class="page-link user">
+      <a href="./editprofile.html">● Edit profile</a>
+      <a href="./postcar.html">● Post car</a>
+      <a href="./postedcars.html">● View car status</a>
+      <a href="">● Logout</a>
+    </div>
+
+    <div class="main">
+      <div class="container">
+        <h1 class="title">List of registered users</h1>
+
+        <table>
+          <tr>
+            <th>Fullname</th>
+            <th>Email</th>
+            <th>Date created</th>
+            <th>Action</th>
+          </tr>
+          <tr>
+            <td>Nibgretu Mengaw</td>
+            <td>nib@gmail.com</td>
+            <td>25/11/2025</td>
+            <td class="table-btn">
+              <button class="btn danger ban-user">Ban</button>
+              <button class="btn danger del-user">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Yonas Sera</td>
+            <td>yoni@gmail.com</td>
+            <td>25/11/2025</td>
+            <td class="table-btn">
+              <button class="btn allow unban-user">Unban</button>
+              <button class="btn danger del-user">Delete</button>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="overlay">
+      <!-- Ban confirmation -->
+      <div class="tile popup info-popup ban-confirmation">
+        <img src="./Images/danger.png" />
+        <h1>Ban Confirmation</h1>
+        <p>Are you sure you want to ban the user?</p>
+        <div class="twin-btn">
+          <button class="btn danger ban-yes">Yes</button>
+          <button class="btn cancel">Cancel</button>
+        </div>
+      </div>
+
+      <!-- Unban confirmation -->
+      <div class="tile popup info-popup unban-confirmation">
+        <img src="./Images/success.png" />
+        <h1>Unban Confirmation</h1>
+        <p>Are you sure you want to Unban the user?</p>
+        <div class="twin-btn">
+          <button class="btn allow unban-yes">Yes</button>
+          <button class="btn cancel">Cancel</button>
+        </div>
+      </div>
+
+      <!-- Delete confirmation  -->
+      <div class="tile popup info-popup del-confirmation">
+        <img src="./Images/danger.png" />
+        <h1>Delete Confirmation</h1>
+        <p>Are you sure you want to delete the user?</p>
+        <div class="twin-btn">
+          <button class="btn danger del-yes">Yes</button>
+          <button class="btn cancel">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="contact-us">
+        <p>&copy; 2025 All rights reserved. Contact us via</p>
+        <a href="mailto:enycardealership@gmail.com"
+          ><img id="gmail" src="./Images/gmail.png"
+        /></a>
+      </div>
+    </div>
+    <script src="./index.js"></script>
+    <script>
+      toggleBanUser.forEach((btn) => {
+        btn.addEventListener("click", openBanUser);
+      });
+
+      toggleUnBanUser.forEach((btn) => {
+        btn.addEventListener("click", openUnBanUser);
+      });
+
+      toggleDelUser.forEach((btn) => {
+        btn.addEventListener("click", openDeleteConfirmation);
+      });
+
+      overlay.addEventListener("click", (e) => {
+        if (overlay.classList.contains("active")) {
+          if (e.target === overlay) overlay.classList.remove("active");
+        }
+      });
+
+      cancel.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          closePopup();
+          closeOverlay();
+        });
+      });
+    </script>
+  </body>
+</html>
